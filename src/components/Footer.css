@@ -1,0 +1,152 @@
+/* --- Footer Main Container --- */
+.footer {
+  background: #f9f9f9;
+  padding: 5rem 0 2rem 0;
+  border-top: 1px solid #eee;
+  width: 100%;
+}
+
+/* --- Box Container & Headers --- */
+.footer .box-container h3 {
+  font-size: 1.5rem;
+  color: #2d2d2d;
+  padding: 1rem 0;
+  font-weight: 700;
+}
+
+.footer .box-container .box a {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #666;
+  padding: 0.8rem 0;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* --- Icon styling for links --- */
+.footer .box-container .box a i {
+  color: #D63384; 
+  margin-right: 10px;
+  width: 20px;
+  text-align: center;
+}
+
+.footer .box-container .box a:hover {
+  color: #D63384;
+  padding-left: 10px;
+}
+
+/* --- Logo Styling --- */
+.footer-logo {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logoName {
+  font-size: 1.8rem;
+  color: #2d2d2d;
+  margin: 0;
+  font-weight: 700;
+}
+
+/* --- Social Icons (The Centering Fix) --- */
+.share {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.share a {
+  height: 45px;
+  width: 45px;
+  background: #D63384;
+  border-radius: 50%;
+  
+  /* FLEXBOX FIX: This centers everything inside the circle */
+  display: inline-flex;
+  align-items: center;      /* Vertical center */
+  justify-content: center;   /* Horizontal center */
+  
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: #ffffff !important;
+  padding: 0;
+  line-height: 0;            /* Removes ghost text spacing */
+}
+
+/* Ensures SVG (WhatsApp) and FontAwesome (Others) match in size */
+.share a svg,
+.share a i {
+  width: 20px;
+  height: 20px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.share a:hover {
+  background: #2d2d2d;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* --- Bottom Credit Section --- */
+.footer-line {
+  margin-top: 3rem;
+  border: 0;
+  border-top: 1px solid black;
+}
+
+.credit {
+  font-size: 1rem;
+  color: #666;
+}
+
+.credit strong {
+  color: #D63384;
+}
+
+/* PlantWeb Solutions Branding */
+.company-text {
+  font-size: 0.9rem;
+  margin-top: 8px;
+  color: #888;
+}
+
+.company-name {
+  color: #27ae60; /* Professional Green */
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.company-name:hover {
+  color: #D63384;
+  cursor: pointer;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+
+  .footer-logo-content, 
+  .share {
+    justify-content: center;
+  }
+
+  .footer .box-container .box a {
+    justify-content: center;
+  }
+
+  .footer .box-container .box a:hover {
+    padding-left: 0;
+  }
+}

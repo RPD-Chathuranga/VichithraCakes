@@ -1,0 +1,46 @@
+.review {
+  background-color: #fff;
+}
+
+.review-box {
+  background: #fdfdfd;
+  border-radius: 15px;
+  border: 1px solid #f1f1f1;
+  height: 100%;
+  transition: 0.3s;
+}
+
+.review-box:hover {
+  border-color: #D63384;
+  transform: translateY(-5px);
+}
+
+.client-review p {
+  line-height: 1.6;
+  font-style: italic;
+  position: relative;
+}
+
+.client-img img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 2px solid #D63384;
+}
+
+.text-pink {
+  color: #D63384;
+}
+
+/* Stars styling */
+.stars i {
+  font-size: 0.8rem;
+  margin-right: 2px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .review-box {
+    margin-bottom: 10px;
+  }
+}

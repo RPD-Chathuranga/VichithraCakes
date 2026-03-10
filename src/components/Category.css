@@ -1,0 +1,123 @@
+/* --- Global Reset for Section --- */
+.product {
+  background-color: #ffffff;
+  padding: 80px 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.title-underline {
+  width: 70px;
+  height: 4px;
+  background: #D63384; 
+  margin: 15px auto;
+  border-radius: 2px;
+}
+
+/* --- Grid Fix (Ensuring cards stretch) --- */
+.product .row {
+  display: flex !important;
+  flex-wrap: wrap !important;
+}
+
+/* --- Product Card Design --- */
+.product-card {
+  display: flex;
+  flex-direction: column; 
+  height: 100%; /* Important: Forces all cards to match height */
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1) !important;
+}
+
+/* --- Image Handling --- */
+.product-img-container {
+  height: 220px;
+  width: 100%;
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+.product-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img-container img {
+  transform: scale(1.1);
+}
+
+/* --- Content & Button Alignment --- */
+.product-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Pushes the 'orderNow' div to the very bottom */
+  text-align: left;
+}
+
+.product-content h3 {
+  font-size: 1.15rem;
+  color: #2d2d2d;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.price-tag {
+  color: #D63384;
+  font-size: 1.1rem;
+}
+
+.orderNow {
+  margin-top: auto; /* The Magic: pushes button down regardless of text length */
+  padding-top: 15px;
+}
+
+/* --- Berry Pink Button --- */
+.btn-order-category {
+  background-color: #D63384 !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 12px 0;
+  border-radius: 50px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  /* Using cubic-bezier makes the hover feel "snappy" and professional */
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-order-category:hover {
+  background-color: #b02a6a !important;
+  /* Lifts the button up and scales it slightly at the same time */
+  transform: translateY(-4px) scale(1.03);
+  /* A wider, softer pink glow for a "floating" effect */
+  box-shadow: 0 12px 24px rgba(214, 51, 132, 0.4);
+}
+
+/* Active state: provides feedback when the button is actually clicked */
+.btn-order-category:active {
+  transform: translateY(-1px) scale(1.01);
+  box-shadow: 0 5px 10px rgba(214, 51, 132, 0.3);
+}
+
+/* Spacing between rows */
+.g-4 {
+  row-gap: 2.5rem !important;
+}
+
+@media (max-width: 768px) {
+  .product-content {
+    text-align: center; /* Optional: Keep text centered only on mobile */
+  }
+}

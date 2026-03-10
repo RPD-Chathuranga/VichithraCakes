@@ -1,0 +1,73 @@
+.newsletter {
+  /* Added a light overlay so your left-aligned text is easy to read */
+  background: linear-gradient(to right, rgba(255,255,255,0.7), transparent), 
+              url('../assets/cakes/new.jpg') no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  padding: 100px 0; /* Extra padding for a more premium look */
+  text-align: left; /* Changed from center */
+}
+
+.newsletter-form {
+  max-width: 550px;
+  margin: 0; /* Changed from 0 auto to keep it on the left */
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: left; /* Ensures title and input align left */
+}
+
+.newsletter-form h3 {
+  color: #2d2d2d;
+  font-size: 1.8rem;
+  text-transform: capitalize;
+  margin-left: 0;
+}
+
+.input-group-custom {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* Ensures button sticks to the input on the left */
+}
+
+.newsletter .box {
+  flex: 1;
+  min-width: 250px; /* Prevents it from getting too small on tablets */
+  padding: 12px 20px;
+  font-size: 1rem;
+  color: #333;
+  border: 2px solid #eee;
+  border-radius: 50px;
+  outline: none;
+}
+
+/* ... rest of your box:focus and box2 styles remain the same ... */
+
+.newsletter .box2 {
+  padding: 12px 30px;
+  font-size: 1rem;
+  color: #fff;
+  background: #D63384; 
+  border-radius: 50px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Mobile responsive - keeps things neat on phones */
+@media (max-width: 576px) {
+  .newsletter {
+    text-align: center; /* Optionally center it only on mobile for better thumb-reach */
+    background: url('../assets/cakes/new.jpg') no-repeat; /* Remove gradient on mobile */
+  }
+  .newsletter-form {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .input-group-custom {
+    flex-direction: column;
+  }
+}

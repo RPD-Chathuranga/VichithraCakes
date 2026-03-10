@@ -1,0 +1,38 @@
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px); /* Blurs the content behind it */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+/* Link Colors */
+.nav-link {
+    color: #444 !important; 
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #d63384 !important; /* Berry Pink hover */
+}
+
+/* THE FIX: Unified Button Color */
+.btn-brand-pink {
+    background-color: #d63384 !important; /* Matches your Product Cards */
+    border: none !important;
+    color: white !important;
+    transition: all 0.3s ease;
+}
+
+.btn-brand-pink:hover {
+    background-color: #b02a6a !important; /* Slightly darker pink for hover */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(214, 51, 132, 0.2);
+}
+
+/* Fix for Hamburger Menu visibility on light background */
+.navbar-toggler-icon {
+    filter: none; /* Removed the white filter since background is light */
+}
+.navbar-toggler {
+    border: 1px solid #fce4ec !important;
+}
